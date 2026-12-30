@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#21131f"><meta name="description" content="Небольшая зимняя история для Николь">
+<title>Для Николь — зимняя история</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="intro" id="intro">
+  <div class="intro-stars">✦　✧　·　✦</div>
+  <div class="intro-small">НЕБОЛЬШАЯ ИСТОРИЯ О НАС</div>
+  <div class="intro-art" aria-hidden="true"><span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span><span class="art-star">✧</span><span class="art-year">2027</span></div>
+  <h1>Для тебя,<br><em>Николь.</em></h1>
+  <p>Фотографии, воспоминания и слова,<br>которые хочется сохранить.</p>
+  <button class="open-btn" id="openStory"><span>Начать историю</span><b>↗</b></button>
+  <div class="intro-sign">С ТЕПЛОМ, ЯРИКА</div>
+</div>
+<header class="topbar"><a class="wordmark" href="#" id="homeLink"><span>✦</span> N & Y <small>WINTER STORY</small></a><div class="top-center" id="chapterName">НАША ИСТОРИЯ</div><button class="contents-toggle" id="contentsToggle">ГЛАВЫ <span>☰</span></button></header>
+<aside class="contents" id="contents" aria-hidden="true"><div class="contents-title">РАЗДЕЛЫ <button id="contentsClose" aria-label="Закрыть">×</button></div><div id="chapterLinks"></div><p>Выбери момент, к которому хочется вернуться.</p></aside>
+<main class="stage story-stage" id="stage" aria-live="polite">
+  <div class="story-shell" id="storyShell">
+    <div class="story-topline"><span>WINTER MEMORIES</span><span id="storyCount">01 / 10</span></div>
+    <div class="story-content" id="pageContent"></div>
+    <div class="story-bottomline"><span>✦</span><span id="storyCaption">СОЗДАНО ДЛЯ НИКОЛЬ</span><span>2027</span></div>
+  </div>
+  <div class="story-controls"><button id="prev" aria-label="Предыдущий раздел">←</button><div class="story-progress"><span id="pageCurrent">01</span><i><b id="progressFill"></b></i><span id="pageTotal">10</span></div><button id="next" aria-label="Следующий раздел">→</button></div>
+  <div class="swipe-hint">ПЕРЕКЛЮЧАЙ РАЗДЕЛЫ <span>←　→</span></div>
+</main>
+<div class="lightbox" id="lightbox"><button id="lightboxClose" aria-label="Закрыть">×</button><img id="lightboxImage" alt="Фотография крупным планом"></div>
+<footer class="site-footer">СОЗДАНО ДЛЯ НИКОЛЬ <span>✦</span> 2027</footer>
+<script src="script.js"></script>
+</body></html>
